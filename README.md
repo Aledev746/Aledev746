@@ -1,81 +1,117 @@
-# Hi, I'm Alessandro 👋
+<div align="center">
 
-**Software Developer · Backend & Mobile Developer** · Computer Engineering student at the University of Palermo
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · aledev746</sub></p>
+<h1>Alessandro De Luca</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Computer Engineering Student @ UniPa 
+Aspiring Cybersecurity Analyst</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-I'm a software developer, working on both backend and mobile development, with a passion for building new projects from scratch and a constant curiosity for new technologies. I learn best by making things: command-line tools, systems programs and anything that helps me understand how software really works under the hood.
+<p><a href="https://github.com/aledev746">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/131974747?u=ac7bbd97e3b198909ecd1504df1454115ad890d0&amp;v=4" width="180" alt="Alessandro De Luca GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-## 🔭 What I'm focused on
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · CSS · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>49 contributions · 14 active days</p></td>
+</tr>
+</table>
 
-- Building and publishing personal projects, with clean code and clear documentation
-- Backend development: application logic, databases and APIs
-- Mobile development: from native apps to cross-platform with React Native
-- Systems and low-level programming (shells, concurrency, file handling)
-- Networking and cybersecurity, which I also study through CTF-style challenges
-- Learning TypeScript and React Native to build mobile applications
+<p><sub>Computer Engineering Student @ UniPa 
+Aspiring Cybersecurity Analyst</sub></p>
 
-## 🛠️ Tech Stack
+<h2>Proof at a glance</h2>
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=flat-square)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=fff&style=flat-square)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=fff&style=flat-square)
-![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=fff&style=flat-square)
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=fff&style=flat-square)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff&style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff&style=flat-square)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000&style=flat-square)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=fff&style=flat-square)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?logo=intellijidea&logoColor=fff&style=flat-square)
-![Cursor](https://img.shields.io/badge/Cursor-000000?logo=cursor&logoColor=fff&style=flat-square)
-![Base44](https://img.shields.io/badge/Base44-FF6B35?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=fff&style=flat-square)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=fff&style=flat-square)
-
-## 📌 Featured Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**auto-declutter**](https://github.com/Aledev746/auto-declutter) | A lightweight CLI that automatically organizes files into extension-based folders, keeping directories like Downloads clean and manageable. | Rust |
-| [**PyPortScanner**](https://github.com/Aledev746/PyPortScanner) | A multithreaded tool for quickly checking open ports on a host, with configurable target, port range, number of threads and timeout. | Python |
-| [**PySh**](https://github.com/Aledev746/PySh) | A basic shell environment built from scratch, created for learning and experimentation. | Python |
-
-> Network tools in this profile are intended for use only on systems I own or have explicit permission to test.
-
-## 🎓 Certifications
-
-<a href="https://www.credly.com/badges/9815e1a7-d7ad-4321-b762-9adb2b67d623">
-  <img alt="Cisco - Introduction to Cybersecurity" src="https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-049FD9?logo=cisco&logoColor=fff&style=for-the-badge" />
-</a>
-
-<sub>Click the badge to verify it on Credly.</sub>
-
-## 🎯 Currently
-
-- 🎓 Studying Computer Engineering at UNIPA
-- 🛡️ Training in cybersecurity (preparing for OliCyber 2026)
-- 🚧 Planning **NextStep**, a mobile app that helps students choose their high school or university path using official public data
-
-## 📊 GitHub Stats
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>49</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aledev746&show_icons=true&theme=transparent&rank_icon=github" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Aledev746&theme=transparent" alt="GitHub Streak" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aledev746"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=aledev746&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131974747%3Fu%3Dac7bbd97e3b198909ecd1504df1454115ad890d0%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=aledev746&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131974747%3Fu%3Dac7bbd97e3b198909ecd1504df1454115ad890d0%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Alessandro De Luca GitHub proof metrics" />
+</picture></a>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=aledev746&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131974747%3Fu%3Dac7bbd97e3b198909ecd1504df1454115ad890d0%26v%3D4&repos=aledev746%2FPortfolio%2Caledev746%2Fauto-declutter%2Caledev746%2FPyPortScanner%2Caledev746%2Faledev746.github.io&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=aledev746&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131974747%3Fu%3Dac7bbd97e3b198909ecd1504df1454115ad890d0%26v%3D4&repos=aledev746%2FPortfolio%2Caledev746%2Fauto-declutter%2Caledev746%2FPyPortScanner%2Caledev746%2Faledev746.github.io&v=recruiter-projects-1&mode=dark" width="100%" alt="Alessandro De Luca selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Aledev746/Portfolio">Portfolio</a></h3>
+<p>A selected public project.</p>
+<p><sub>HTML · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/Aledev746/Portfolio">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Aledev746/auto-declutter">auto-declutter</a></h3><p>A lightweight Rust CLI that automatically organizes files into extension-based folders, helping keep directories such as Downloads clean and manageabl</p><p><sub>Rust · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Aledev746/PyPortScanner">PyPortScanner</a></h3><p>PortScanner is a multithreaded Python tool for quickly checking open ports on a host. It lets you set the target, port range, number of threads, and t</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Aledev746/aledev746.github.io">aledev746.github.io</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aledev746&layout=compact&theme=transparent" alt="Top Languages" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aledev746&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131974747%3Fu%3Dac7bbd97e3b198909ecd1504df1454115ad890d0%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=aledev746&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131974747%3Fu%3Dac7bbd97e3b198909ecd1504df1454115ad890d0%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Alessandro De Luca technology stack" />
+</picture>
 </p>
 
-## 📫 Get in touch
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>42% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>24% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>19% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>13% of public code</sub></td>
+<td width="20%" align="center"><strong>Rust</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
 
-- 📧 [alexdl0418@gmail.com](mailto:alexdl0418@gmail.com)
+<h2>Consistency signal</h2>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aledev746&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131974747%3Fu%3Dac7bbd97e3b198909ecd1504df1454115ad890d0%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=aledev746&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131974747%3Fu%3Dac7bbd97e3b198909ecd1504df1454115ad890d0%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Alessandro De Luca contribution activity" />
+</picture>
+</p>
 
-<sub>Open to feedback, ideas and collaboration. If you find one of my projects useful, a ⭐ is always appreciated.</sub>
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/aledev746">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Alessandro De Luca · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aledev746">GitSkins</a></sub></p>
